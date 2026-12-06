@@ -1,6 +1,6 @@
 cask "brew-updates" do
-  version "1.11.0"
-  sha256 "f0790c77516b94175926b8c89a6dcedef5d6422fa68878c6707aab1ac0830406"
+  version "1.12.0"
+  sha256 "2a18e23c9465360459bd4b999aa3f3e1ea45109ffc200e3187d3ad7e5a053ec9"
 
   url "https://github.com/jxman/brew-updates/releases/download/app-v#{version}/Brew-Updates-#{version}.dmg"
   name "Brew Updates"
